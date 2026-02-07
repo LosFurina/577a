@@ -6,6 +6,14 @@
 Discusses unclear goals, context dependence, data quality issues, misinterpretation, and balancing competing attributes. Emphasizes metrics as learning tools rather than punishment mechanisms.
 讨论目标不清、情境依赖、数据质量、误读与属性权衡等问题，强调度量应服务于学习改进而非惩罚。
 
+## Explanation
+## 原文解读
+- Line 513–522: Identifies unclear measurement goals as a core issue and recommends GQM to link goals, questions, and metrics; 行 513–522：指出目标不清会导致数据失真，建议用 GQM 将目标—问题—指标对齐。
+- Line 526–533: Explains metrics are context-dependent and must be calibrated to project, tech stack, and domain rather than used universally; 行 526–533：强调指标高度情境化，需结合项目与技术背景校准，不能“一刀切”。
+- Line 537–545: Highlights data collection/accuracy problems from manual errors, tool setup, and inconsistent defect definitions; 行 537–545：指出数据采集易受人工误差、工具配置与缺陷定义不一致影响。
+- Line 549–556: Warns against misinterpretation and punitive use of metrics, advocating holistic analysis and learning-oriented use; 行 549–556：提醒指标易被误读或用作惩罚，应结合上下文进行学习改进。
+- Line 558–566: Notes trade-offs among quality attributes (e.g., security vs performance) and the need to balance them; 行 558–566：指出质量属性存在权衡（如安全与性能），需进行平衡决策。
+
 Mapped Original Sections:
 原文对应小节：
 - 6 Challenges in Software Quality Measurement (line 503)

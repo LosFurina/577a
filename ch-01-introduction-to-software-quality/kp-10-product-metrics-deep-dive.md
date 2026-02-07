@@ -6,6 +6,15 @@
 Surveys product metrics definitions and categories aligned with ISO/IEC 25010, including functionality, reliability, usability, efficiency, maintainability, and portability. Covers selection, visualization, lifecycle usage, and pitfalls.
 梳理产品度量的定义与类别，涵盖功能性、可靠性、易用性、效率、可维护性与可移植性，并讨论指标选择、可视化、生命周期应用与常见误区。
 
+## Explanation
+## 原文解读
+- Line 1759–1778: Defines product metrics as quantifying internal and external product attributes, focusing on what is built rather than how or when it is built; 行 1759–1778：将产品度量定义为衡量产品内外部属性的指标，强调关注“产品本身”。
+- Line 1782–1813: Explains why product metrics matter and distinguishes them from process/project metrics while noting their interconnections; 行 1782–1813：说明产品度量的重要性，并与过程/项目度量区分，同时强调三类指标相互关联。
+- Line 2052–2056: Aligns product-metric categories with ISO/IEC 25010 characteristics such as functionality, reliability, usability, efficiency, maintainability, and portability; 行 2052–2056：将产品度量类别与 ISO/IEC 25010 特性对应（功能性、可靠性、易用性、效率、可维护性、可移植性等）。
+- Line 2267–2302: Emphasizes selecting metrics based on business goals, stakeholder needs, and context using approaches like GQM; 行 2267–2302：强调以业务目标、利益相关者需求与情境为导向选择指标，可借助 GQM。
+- Line 2434–2479: Describes common challenges (data accuracy, misinterpretation, single-metric bias, resistance) and best practices (baselines, balanced scorecards, continuous monitoring); 行 2434–2479：指出数据准确性、误读、单指标偏差与抵触等问题，并建议基线、平衡指标与持续监测等实践。
+- Line 2485–2542: Shows how product metrics shift across the lifecycle—requirements/design, development/testing, and deployment/maintenance—with different metrics at each stage; 行 2485–2542：说明产品度量在生命周期各阶段的侧重点变化，从需求设计到开发测试再到部署维护。
+
 Mapped Original Sections:
 原文对应小节：
 - 1 Introduction to Product Metrics (line 1757)
