@@ -97,6 +97,23 @@ def validate_chapter(slug: str) -> list[str]:
         if "原文行号范围：" not in kp_text:
             errors.append(f"KP missing '原文行号范围：' line: {kp_path}")
 
+        try:
+            exp_idx = kp_lines.index("## Explanation")
+            zh_idx = kp_lines.index("## 原文解读", exp_idx + 1)
+        except ValueError:
+            errors.append(f"KP missing Explanation headings: {kp_path}")
+        else:
+            bullet_lines = []
+            for line in kp_lines[zh_idx + 1 :]:
+                if line.startswith("## "):
+                    break
+                if line.startswith("- "):
+                    bullet_lines.append(line)
+            if not (3 <= len(bullet_lines) <= 6):
+                errors.append(
+                    f"KP Explanation should have 3-6 bullets, found {len(bullet_lines)}: {kp_path}"
+                )
+
     return errors
 
 
