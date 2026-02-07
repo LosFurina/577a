@@ -6,6 +6,15 @@
 Explains integrating Agile and DevOps metrics into unified dashboards and avoiding misuse or gaming.
 说明如何将敏捷与 DevOps 指标整合到统一仪表盘，并避免指标滥用或作假。
 
+## Explanation
+## 原文解读
+- Line 6378–6388: Describes integrating Agile and DevOps metrics to connect team flow with delivery performance; 行 6378–6388：说明整合敏捷与 DevOps 指标，将团队流动与交付表现关联起来。
+- Line 6389–6401: Highlights synergies—Agile metrics guide team-level improvements while DevOps metrics reflect pipeline/operations outcomes; 行 6389–6401：强调协同：敏捷指标促进团队改进，DevOps 指标反映交付与运营结果。
+- Line 6402–6435: Recommends a unified dashboard to visualize throughput, stability, quality, and workflow bottlenecks; 行 6402–6435：建议使用统一仪表盘展示吞吐、稳定性、质量与流程瓶颈。
+- Line 6436–6475: Notes integration challenges and best practices such as consistent definitions, automation, and cultural alignment; 行 6436–6475：指出整合挑战与实践要点，如统一定义、自动化与文化对齐。
+- Line 7117–7141: Explains DORA metrics must be analyzed together to avoid speed–quality tradeoffs; 行 7117–7141：说明 DORA 指标需整体分析以避免速度与质量的失衡。
+- Line 7145–7167: Warns against isolated optimization that creates perverse incentives (e.g., high DF with high CFR); 行 7145–7167：警示单指标优化会带来反效果（如高频部署但高失败率）。
+
 Mapped Original Sections:
 原文对应小节：
 - 4 Integrating Agile and DevOps Quality Metrics (line 6378)
