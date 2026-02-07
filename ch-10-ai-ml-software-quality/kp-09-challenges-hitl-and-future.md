@@ -6,6 +6,15 @@
 Addresses data quality, model drift, skill gaps, and tooling complexity, emphasizing human-in-the-loop practices and ethical considerations for future AI/ML QA.
 讨论数据质量、模型漂移、技能缺口与工具复杂度，强调人机协作与伦理考量在未来 AI/ML 质量保障中的重要性。
 
+## Explanation
+## 原文解读
+- Line 8879–8894: AI/ML adoption is constrained by data dependency—without clean, labeled history, models underperform, so a robust data strategy is prerequisite; 行 8879–8894：AI/ML 落地受数据质量制约，缺少干净标注数据会导致模型失准，因此必须先建立数据策略。
+- Line 8895–8917: Models can miss novel edge cases and suffer drift as systems evolve, requiring human oversight plus continuous monitoring and retraining; 行 8895–8917：模型可能漏掉新型边界场景且随系统演进产生漂移，需要人工把关并持续监测与再训练。
+- Line 8903–8933: Teams face skill gaps, integration complexity with existing pipelines, and upfront cost/ROI uncertainty, calling for upskilling and phased adoption; 行 8903–8933：团队还面临技能缺口、与现有流水线集成复杂度，以及前期投入与 ROI 不确定性，需要培训与分阶段落地。
+- Line 8934–8961: HITL is essential because humans provide intent, context, and judgment; AI should augment testers who curate model outputs; 行 8934–8961：HITL 必不可少，因为人类掌握产品意图与情境判断，AI 应增强测试人员并由其审核模型结果。
+- Line 8962–8991: Practical HITL includes reviewing AI-flagged regressions, refining triage, improving generated tests, and feeding corrections back to models; 行 8962–8991：HITL 实践包括复核回归、优化分诊、完善生成用例，并通过反馈持续校正模型。
+- Line 8992–9071: Future trends point to generative and agentic AI plus stronger ethics/bias controls, while conclusions stress strategic adoption and continued human partnership; 行 8992–9071：未来趋势包括生成式与代理式 AI，以及更严格的伦理与偏见治理；结论强调应战略性采用并保持人机协作。
+
 Mapped Original Sections:
 原文对应小节：
 - 5 Challenges and Considerations for Implementation (line 8879)
