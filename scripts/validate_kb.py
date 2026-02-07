@@ -107,6 +107,14 @@ def validate_chapter(slug: str) -> list[str]:
             for line in kp_lines[zh_idx + 1 :]:
                 if line.startswith("## "):
                     break
+                if line.startswith("Mapped Original Sections:"):
+                    break
+                if line.startswith("原文对应小节："):
+                    break
+                if line.startswith("Original Line Ranges:"):
+                    break
+                if line.startswith("原文行号范围："):
+                    break
                 if line.startswith("- "):
                     bullet_lines.append(line)
             if not (3 <= len(bullet_lines) <= 6):
