@@ -6,6 +6,14 @@
 Summarizes Google’s metrics portfolio (coverage, defect density, DORA, user feedback) and links it to GQM thinking.
 总结覆盖率、缺陷密度、DORA、用户反馈等指标组合，并与 GQM 思路对齐。
 
+## Explanation
+## 原文解读
+- Line 9409–9415: Google’s quality program is strongly data-driven, combining quantitative and qualitative measures; 行 9409–9415：Google 的质量管理高度数据化，并结合定量与定性度量。
+- Line 9417–9488: The metrics portfolio spans code quality, test coverage, defect density, DORA metrics (MTTR, lead time), customer-reported bugs, release frequency, and user satisfaction; 行 9417–9488：指标组合覆盖代码质量、测试覆盖率、缺陷密度、DORA 指标（MTTR、变更前置时间）、客户反馈缺陷、发布频率与用户满意度。
+- Line 9489–9511: Google’s practice aligns with GQM: define goals, ask guiding questions, then select metrics suited to context; 行 9489–9511：Google 的度量方式与 GQM 一致：先设目标、再提问题、最终选择符合情境的指标。
+- Line 9512–9521: Qualitative data (e.g., developer surveys, user feedback) contextualizes quantitative metrics for a holistic view; 行 9512–9521：定性数据（如开发者调查、用户反馈）为定量指标提供语境，形成整体视角。
+- Line 9522–9531: Metrics feed continuous, data-driven decisions to prioritize improvements and resource allocation; 行 9522–9531：指标支撑持续的数据驱动决策，用于优先级排序与资源配置。
+
 Mapped Original Sections:
 原文对应小节：
 - 5 Software Quality Metrics and Analysis at Google (line 9409)

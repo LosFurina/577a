@@ -6,6 +6,14 @@
 Describes internal tooling, open-source contributions, and workflow integration supporting quality at scale.
 描述内部工具、开源贡献与工作流集成对规模化质量保障的支撑。
 
+## Explanation
+## 原文解读
+- Line 9532–9538: Google’s quality at scale relies on a sophisticated ecosystem of internal tools plus open-source influence; 行 9532–9538：Google 的规模化质量依赖内部工具生态与开源影响力的结合。
+- Line 9546–9556: A massive continuous testing system runs thousands of tests per change with parallel execution for fast feedback; 行 9546–9556：大规模持续测试系统对每次变更运行成千上万测试，并行执行以快速反馈。
+- Line 9557–9576: Custom test runners and hermetic environments ensure consistent results, while internal review/analysis platforms enforce standards early; 行 9557–9576：定制测试运行器与密封环境保证一致性，内部评审/静态分析平台提前执行标准约束。
+- Line 9577–9601: Google shapes industry practices through DORA metrics and open-source testing frameworks like Google Test/Mock; 行 9577–9601：Google 通过 DORA 指标与开源测试框架（如 Google Test/Mock）影响行业实践。
+- Line 9602–9624: Tools integrate tightly with version control and productivity workflows so quality gates and insights are built into daily development; 行 9602–9624：工具与版本控制和生产力流程深度集成，使质量门禁与洞察融入日常开发。
+
 Mapped Original Sections:
 原文对应小节：
 - 6 Tools and Technologies Supporting Google's Quality (line 9532)
