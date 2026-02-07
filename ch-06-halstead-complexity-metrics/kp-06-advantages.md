@@ -6,6 +6,13 @@
 Summarizes strengths such as objectivity, conceptual language-independence, early estimation, and correlation with effort/defects.
 总结客观性、概念层面的语言无关性、早期估算能力与对工作量/缺陷的相关性等优势。
 
+## Explanation
+## 原文解读
+- Line 5052–5058: Highlights objectivity—metrics are numeric, code-derived, and reduce subjective bias; 行 5052–5058：强调客观性：指标源自代码计数，减少主观偏差。
+- Line 5064–5070: Notes conceptual language-independence via universal operator/operand notions; 行 5064–5070：指出操作符/操作数概念具有语言无关性。
+- Line 5075–5081: Describes early estimation benefits for effort, time, and resource planning; 行 5075–5081：说明可用于早期估算工作量、时间与资源规划。
+- Line 5085–5093: Summarizes suggested correlations with effort/time/defects to guide testing, refactoring, and maintainability decisions; 行 5085–5093：概述与工作量/时间/缺陷的相关性，用于测试、重构与可维护性决策。
+
 Mapped Original Sections:
 原文对应小节：
 - 6 Advantages of Halstead Metrics (line 5044)

@@ -6,6 +6,14 @@
 Outlines limitations including simplistic token views, structural blind spots, style sensitivity, and inconsistent validation.
 指出操作符/操作数视角过于简化、忽视结构、对编码风格敏感以及验证不一致等局限。
 
+## Explanation
+## 原文解读
+- Line 5109–5117: Critiques the equal weighting of all operators/operands, which ignores semantic complexity; 行 5109–5117：批评对操作符/操作数一视同仁，忽视语义复杂度差异。
+- Line 5122–5132: Notes Halstead ignores control flow and structure, unlike cyclomatic complexity; 行 5122–5132：指出 Halstead 不考虑控制流与结构，而圈复杂度能覆盖这一点。
+- Line 5136–5144: Highlights sensitivity to programming style and language constructs, reducing comparability; 行 5136–5144：强调对编码风格和语言特性敏感，降低可比性。
+- Line 5149–5156: Reports inconsistent empirical validation and weak, context-dependent correlations; 行 5149–5156：指出实证验证不一致，相关性弱且受情境影响。
+- Line 5162–5169: Describes ambiguity in defining operators/operands across languages, complicating tooling; 行 5162–5169：说明跨语言操作符/操作数定义含糊，增加工具实现难度。
+
 Mapped Original Sections:
 原文对应小节：
 - 7 Limitations and Criticisms of Halstead Metrics (line 5097)

@@ -6,6 +6,15 @@
 Compares Halstead with cyclomatic complexity, LOC, and function points, and discusses modern usage in static analysis and research.
 对比 Halstead 与圈复杂度、LOC、功能点，并讨论其在现代静态分析与研究中的意义。
 
+## Explanation
+## 原文解读
+- Line 5179–5183: Frames Halstead as one of several complementary complexity metrics, each offering a different lens; 行 5179–5183：指出 Halstead 是多种复杂度度量之一，各指标提供不同视角。
+- Line 5188–5217: Compares Halstead’s lexical focus with cyclomatic complexity’s control-flow focus, noting they are complementary; 行 5188–5217：对比 Halstead 的词法复杂度与圈复杂度的控制流复杂度，强调二者互补。
+- Line 5223–5247: Contrasts Halstead with LOC, arguing volume is less sensitive to formatting and better captures language richness; 行 5223–5247：对比 LOC，指出 Halstead 体积指标对格式不敏感且能体现语言丰富度。
+- Line 5253–5293: Explains function points measure user-visible functionality from requirements, while Halstead is code-level, and they can be used together; 行 5253–5293：说明功能点从需求衡量用户功能，Halstead 从代码层面衡量复杂度，两者可结合使用。
+- Line 5313–5333: Describes modern integration into CI/CD and static analysis tools to flag high effort/difficulty modules; 行 5313–5333：说明 Halstead 现已集成到 CI/CD 与静态分析工具，用于标记高复杂度模块。
+- Line 5337–5351: Notes ongoing research interest and use alongside other metrics for maintainability, defect prediction, and effort studies; 行 5337–5351：指出学术研究仍关注其与可维护性、缺陷预测与工作量的关系。
+
 Mapped Original Sections:
 原文对应小节：
 - 8 Comparison with Other Software Complexity Metrics (line 5177)
