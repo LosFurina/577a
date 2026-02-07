@@ -8,31 +8,31 @@ Original Lines: 9–2617
 
 ## Abstract
 ## 摘要
-Introduces software quality as a multidimensional concept spanning requirements, user expectations, and long-term maintainability. Surveys authoritative definitions (IEEE/ISO/ASQ), core attributes (ISO/IEC 25010), and classic quality models. Traces the evolution of metrics from the software crisis to Agile/DevOps and AI-assisted measurement, and explains why measurement matters for risk, cost, and decision-making. Categorizes metrics and highlights challenges such as context dependence, data quality, and metric misuse.
-本章将软件质量界定为多维概念，涵盖需求符合性、用户期望与可维护性等长期属性。综述权威定义（IEEE/ISO/ASQ）、核心质量特性（ISO/IEC 25010）以及经典质量模型。回顾从“软件危机”到敏捷/DevOps与AI辅助度量的演进，说明度量对风险控制、成本管理与决策支持的重要性。同时给出度量分类并强调情境依赖、数据质量与指标滥用等挑战。
+Defines software quality as a multidimensional concept encompassing requirements compliance, user expectations, and maintainability, and situates it within authoritative definitions (IEEE/ISO/ASQ), ISO/IEC 25010 characteristics, and classic quality models. Traces the evolution of metrics from the software crisis through Agile/DevOps and AI-assisted measurement, arguing for measurement to support risk control, cost management, and decision-making while noting context dependence, data quality, and metric misuse as persistent challenges.
+本章将软件质量界定为多维概念，涵盖需求符合性、用户期望与可维护性，并结合权威定义（IEEE/ISO/ASQ）、ISO/IEC 25010 质量特性与经典质量模型加以定位。回顾从“软件危机 (software crisis)”到敏捷/DevOps (Agile/DevOps) 与 AI 辅助度量 (AI-assisted measurement) 的演进，指出度量对风险控制、成本管理与决策支持的必要性，同时强调情境依赖 (context dependence)、数据质量 (data quality) 与指标滥用 (metric misuse) 的持续挑战。
 
 ## Chapter Key Points
 ## 本章重点
-- [Software Quality Scope and Impact](kp-01-software-quality-scope-and-impact.md) — Explains how software underpins modern society and why failures can cause financial, safety, and reputational damage. Frames quality as a strategic necessity rather than a purely technical concern.
-- [软件质量的范围与影响](kp-01-software-quality-scope-and-impact.md) — 说明软件已成为现代社会基础设施，质量失效会带来财务、安全与声誉风险。强调软件质量是战略性需求，而不只是技术问题。
-- [Authoritative Definitions and Stakeholder Perspectives](kp-02-authoritative-definitions-and-stakeholder-views.md) — Compares IEEE/ISO/ASQ definitions, highlighting the tension between meeting specified requirements and satisfying user expectations. Notes that developers, users, managers, and QA practitioners emphasize different quality views.
-- [权威定义与利益相关者视角](kp-02-authoritative-definitions-and-stakeholder-views.md) — 对比 IEEE/ISO/ASQ 的定义，强调“满足规范”与“满足用户期望”之间的张力。指出开发者、用户、管理者与质量人员对质量的关注点不同。
-- [Objective vs. Subjective Quality and Core Attributes](kp-03-objective-subjective-quality-and-attributes.md) — Distinguishes objective measures (defects, performance) from subjective user experience. Summarizes ISO/IEC 25010 characteristics and emphasizes trade-offs among attributes.
-- [主客观质量与核心特性](kp-03-objective-subjective-quality-and-attributes.md) — 区分可量化的客观指标（缺陷、性能）与用户感知的主观体验。概述 ISO/IEC 25010 特性，并强调属性之间的权衡关系。
-- [Early History: Software Crisis and Foundational Metrics](kp-04-early-history-and-foundational-metrics.md) — Describes the software crisis and the rise of software engineering discipline. Highlights foundational metrics such as Cyclomatic Complexity, Halstead metrics, SLOC, and Fagan inspections.
-- [早期历史：软件危机与基础度量](kp-04-early-history-and-foundational-metrics.md) — 描述“软件危机”与软件工程学科的形成。强调圈复杂度、Halstead 度量、SLOC 与 Fagan 检查等基础度量。
-- [Modern Evolution of Metrics](kp-05-modern-evolution-of-metrics.md) — Presents the extended timeline from 1980s standardization to Agile/DevOps and AI-driven analytics. Emphasizes the move toward context-specific metrics, operational quality, UX, and security.
-- [度量的现代演进](kp-05-modern-evolution-of-metrics.md) — 梳理从 1980s 标准化到敏捷/DevOps 与 AI 分析的长期演进。强调从“一刀切”转向情境化度量，并关注运维质量、UX 与安全指标。
-- [Why Measure Software Quality](kp-06-why-measure-quality.md) — Explains measurement motivations: risk mitigation, cost control, customer satisfaction, maintainability, and better project decisions. Links these goals to measurable outcomes.
-- [度量软件质量的动因](kp-06-why-measure-quality.md) — 解释度量动因：风险控制、成本管理、客户满意度、可维护性与项目决策改进，并将这些目标与可度量结果关联。
-- [Categories of Software Metrics](kp-07-metrics-categories.md) — Classifies metrics into product, process, and project categories and clarifies what each captures. Provides a basis for combining multiple metric types for a holistic view.
-- [软件度量的分类](kp-07-metrics-categories.md) — 将度量分为产品、过程与项目三类并说明各自关注点，为多维度联合度量提供基础。
-- [Challenges in Software Quality Measurement](kp-08-measurement-challenges.md) — Discusses unclear goals, context dependence, data quality issues, misinterpretation, and balancing competing attributes. Emphasizes metrics as learning tools rather than punishment mechanisms.
-- [软件质量度量的挑战](kp-08-measurement-challenges.md) — 讨论目标不清、情境依赖、数据质量、误读与属性权衡等问题，强调度量应服务于学习改进而非惩罚。
-- [Measurement Frameworks and Applications](kp-09-measurement-frameworks-and-applications.md) — Introduces measurement theory and the GQM approach, linking goals to questions and metrics. Summarizes practical applications in QA, project management, process improvement, and ROI analysis.
-- [度量框架与应用](kp-09-measurement-frameworks-and-applications.md) — 介绍度量理论与 GQM 方法，将目标、问题与指标串联。概述其在质量保证、项目管理、过程改进与 ROI 评估中的应用。
-- [Product Metrics Deep Dive](kp-10-product-metrics-deep-dive.md) — Surveys product metrics definitions and categories aligned with ISO/IEC 25010, including functionality, reliability, usability, efficiency, maintainability, and portability. Covers selection, visualization, lifecycle usage, and pitfalls.
-- [产品度量深入](kp-10-product-metrics-deep-dive.md) — 梳理产品度量的定义与类别，涵盖功能性、可靠性、易用性、效率、可维护性与可移植性，并讨论指标选择、可视化、生命周期应用与常见误区。
+- [Software Quality Scope and Impact](kp-01-software-quality-scope-and-impact.md) — Frames software quality as a strategic requirement by linking failures to financial, safety, and reputational consequences in modern infrastructure.
+- [软件质量的范围与影响](kp-01-software-quality-scope-and-impact.md) — 将软件质量定位为战略性要求 (strategic requirement)，通过财务、安全与声誉后果说明其在现代基础设施中的关键性。
+- [Authoritative Definitions and Stakeholder Perspectives](kp-02-authoritative-definitions-and-stakeholder-views.md) — Contrasts IEEE/ISO/ASQ definitions to show the dual emphasis on requirements conformance and user expectations across stakeholder roles.
+- [权威定义与利益相关者视角](kp-02-authoritative-definitions-and-stakeholder-views.md) — 对比 IEEE/ISO/ASQ 定义，强调“符合需求 (requirements conformance)”与“满足用户期望 (user expectations)”的双重取向，并指出不同利益相关者的关注差异。
+- [Objective vs. Subjective Quality and Core Attributes](kp-03-objective-subjective-quality-and-attributes.md) — Distinguishes objective measures (defects, performance) from subjective user experience and summarizes ISO/IEC 25010 characteristics and their trade-offs.
+- [主客观质量与核心特性](kp-03-objective-subjective-quality-and-attributes.md) — 区分客观度量（缺陷、性能）与主观体验，并概述 ISO/IEC 25010 特性及其权衡 (trade-offs)。
+- [Early History: Software Crisis and Foundational Metrics](kp-04-early-history-and-foundational-metrics.md) — Summarizes the software crisis and the rise of software engineering while highlighting foundational metrics such as Cyclomatic Complexity, Halstead Metrics, SLOC, and Fagan Inspections.
+- [早期历史：软件危机与基础度量](kp-04-early-history-and-foundational-metrics.md) — 概述“软件危机 (software crisis)”与软件工程兴起，并强调圈复杂度 (Cyclomatic Complexity)、Halstead 度量 (Halstead Metrics)、SLOC 与 Fagan 检查 (Fagan Inspections) 等基础度量。
+- [Modern Evolution of Metrics](kp-05-modern-evolution-of-metrics.md) — Outlines the evolution from 1980s standardization to Agile/DevOps and AI-driven analytics, emphasizing context-specific metrics and operational, UX, and security concerns.
+- [度量的现代演进](kp-05-modern-evolution-of-metrics.md) — 概述从 1980s 标准化到敏捷/DevOps (Agile/DevOps) 与 AI 驱动分析 (AI-driven analytics) 的演进，强调情境化指标与运维、UX 与安全关注。
+- [Why Measure Software Quality](kp-06-why-measure-quality.md) — Articulates measurement motivations—risk mitigation, cost control, customer satisfaction, maintainability, and decision support—and links them to actionable outcomes.
+- [度量软件质量的动因](kp-06-why-measure-quality.md) — 阐明度量动因——风险控制、成本管理、客户满意度、可维护性与决策支持——并将其与可操作结果关联。
+- [Categories of Software Metrics](kp-07-metrics-categories.md) — Classifies metrics into product, process, and project categories and clarifies each category’s diagnostic role in a holistic view.
+- [软件度量的分类](kp-07-metrics-categories.md) — 将度量划分为产品、过程与项目三类，并说明各类指标在整体诊断 (holistic view) 中的作用。
+- [Challenges in Software Quality Measurement](kp-08-measurement-challenges.md) — Identifies persistent challenges including unclear goals, context dependence, data quality issues, misinterpretation, and attribute trade-offs, and cautions against punitive metric use.
+- [软件质量度量的挑战](kp-08-measurement-challenges.md) — 指出目标不清、情境依赖 (context dependence)、数据质量问题、误读与属性权衡等挑战，并强调避免将指标作为惩罚工具。
+- [Measurement Frameworks and Applications](kp-09-measurement-frameworks-and-applications.md) — Introduces measurement theory and GQM, linking goals to questions and metrics and summarizing applications in QA, project management, process improvement, and ROI analysis.
+- [度量框架与应用](kp-09-measurement-frameworks-and-applications.md) — 介绍度量理论与 GQM 方法，将目标—问题—指标串联，并概述其在质量保证 (QA)、项目管理、过程改进与 ROI 分析中的应用。
+- [Product Metrics Deep Dive](kp-10-product-metrics-deep-dive.md) — Surveys product-metrics definitions and ISO/IEC 25010-aligned categories, and covers selection, visualization, lifecycle usage, and common pitfalls.
+- [产品度量深入](kp-10-product-metrics-deep-dive.md) — 梳理产品度量定义与 ISO/IEC 25010 对齐的分类，并涵盖指标选择、可视化、生命周期使用与常见陷阱。
 
 ## Source Sections
 ## 来源小节
